@@ -1,98 +1,41 @@
-<div align="center">
-```
-   _       _    _   _ __  __ ___ ____  __  __
-  | | __ _| |  | | | |  \/  | __| __ \|  \/  |
-  | |/ _` | |  | | | | |\/| | _||    /| |\/| |
-  |_|\__,_|_|  |_|_|_|_|  |_|___|_|\_\|_|  |_|
-```
-Jaume Ruiz — AI Engineer
-Building AI systems that work in the real world.
-Mostrar imagen
-Mostrar imagen
-Mostrar imagen
-</div>
+# jaumerrm.dev
 
-Sobre este proyecto
-Este repositorio contiene el código fuente de mi portfolio profesional en jaumerrm.dev.
-No es un portfolio académico. Es la muestra de lo que construyo: sistemas de IA que alguien puede usar en una empresa mañana. Visión artificial, RAG, agentes, APIs, dashboards industriales.
+Portfolio profesional de **Jaume Ruiz** — Digital Consultant en Goodwork by Lean Best. Industria, datos e IA aplicada.
 
-Proyectos destacados
-<table>
-<tr>
-<td width="50%" valign="top">
-Smoke & Fire Detection AI
-Sistema de visión artificial para detección de humo e incendios en tiempo real.
-Stack
-Python YOLOv8 PyTorch RunPod
-Dataset propio: Fire & Smoke + COCO + imágenes negativas. Entrenado en GPUs cloud.
-Uso potencial: seguridad industrial, monitorización perimetral, prevención de incendios.
-</td>
-<td width="50%" valign="top">
-Lean AI Assistant
-Asistente RAG especializado en Lean Manufacturing.
-Stack
-Python LangChain Qdrant LLM Streamlit
-Consultas en lenguaje natural sobre OEE, Takt Time, desperdicios (muda) y eficiencia de proceso.
-Orientado a: ingenieros de proceso, operarios y equipos de mejora continua.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-Smart Factory Control Tower
-Dashboard de monitorización industrial en tiempo real.
-Stack
-Python FastAPI WebSockets
-Seguimiento de máquinas, producción y métricas operativas. Arquitectura inspirada en digital factory.
-</td>
-<td width="50%" valign="top">
-Polleria App
-SaaS de gestión para negocio local. Caso real.
-Stack
-Python FastAPI WebSockets Tablets
-TPV + pedidos + red local. Modelo de negocio: hardware + suscripción mensual.
-</td>
-</tr>
-</table>
+Web: [jaumerrm.dev](https://www.jaumerrm.dev) · [LinkedIn](https://linkedin.com/in/jaume-ruiz-ruano-marcos) · [GitHub](https://github.com/Jaume92)
 
-Stack tecnológico
-IA / ML          Python · PyTorch · Scikit-learn · YOLOv8 · Transformers
-LLM Systems      LangChain · LlamaIndex · LangGraph · CrewAI · RAG
-Vector DB        Qdrant
-Backend          FastAPI · REST APIs · WebSockets
-Frontend         Next.js · React · TypeScript · TailwindCSS
-Datos            Pandas · NumPy · SQL
-Infra            Vercel · RunPod · AWS S3
+## Proyectos destacados
 
-Desarrollo local
-bash# Clonar el repositorio
+| Proyecto | Stack |
+| --- | --- |
+| Lean AI Assistant — asistente RAG sobre Lean Manufacturing | Python, LangChain, Qdrant |
+| Pollería App — pedidos y TPV en red local para un negocio real | FastAPI, WebSockets, Next.js |
+| Detección de humo y fuego — visión artificial | YOLOv8, PyTorch, RunPod |
+| Smart Factory Control Tower — KPIs de planta en tiempo real | Python, FastAPI, Power BI |
+| AI Expense Tracker OCR — facturas a datos estructurados | Python, OCR, FastAPI |
+| Power BI Portfolio — analítica de producción y ventas | Power BI, Lean |
+
+Los datos de los proyectos viven en [`data/projects.ts`](data/projects.ts).
+
+## Stack de la web
+
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Framer Motion · Vercel.
+
+## Desarrollo local
+
+```bash
 git clone https://github.com/Jaume92/jaumerrm_web.git
 cd jaumerrm_web
+pnpm install
+pnpm dev
+```
 
-# Instalar dependencias
-npm install
+Abre <http://localhost:3000>.
 
-# Ejecutar en local
-npm run dev
-Abre http://localhost:3000 en tu navegador.
+## Privacidad
 
-Despliegue
-Desplegado en Vercel. Cada push a main actualiza el sitio automáticamente.
-Disponible en: https://jaumerrm.dev
+La analítica (Microsoft Clarity) solo se carga en producción y después de que la persona visitante la acepte en el banner.
 
-Mejoras previstas
+## Despliegue
 
- Sistema de filtrado de proyectos por tecnología
- Sección de artículos técnicos
- Formulario de contacto integrado
- Optimización SEO
- Demos interactivas embebidas
-
-
-<div align="center">
-Jaume Ruiz — AI Engineer
-Formación en ingeniería mecánica y diseño industrial, reconvertida en sistemas de IA aplicada.
-Enfocado en industria, automatización y productos que resuelven problemas reales.
-jaumerrm.dev · linkedin.com/in/jaumerrm · github.com/Jaume92
-</div>
-GitHub: github.com/Jaume92
-Web: jaumerrm.dev
+Vercel. Cada push a `main` actualiza el sitio.
