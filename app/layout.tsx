@@ -1,7 +1,12 @@
 import "./globals.css";
+import { Inter, Fraunces, JetBrains_Mono } from "next/font/google";
 import type { Metadata } from "next";
 import SiteNav from "@/components/SiteNav";
 import CookieConsent from "@/components/CookieConsent";
+
+const body = Inter({ subsets: ["latin"], variable: "--font-body", display: "swap" });
+const serif = Fraunces({ subsets: ["latin"], variable: "--font-serif", display: "swap" });
+const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap" });
 
 const description = "Desarrollador Fullstack, Automatización e IA aplicada";
 
@@ -24,7 +29,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es">
+    <html lang="es" className={`${body.variable} ${serif.variable} ${mono.variable}`}>
       <body>
         <SiteNav />
         {children}

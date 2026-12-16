@@ -8,6 +8,7 @@ Web: [jaumerrm.dev](https://www.jaumerrm.dev) · [LinkedIn](https://linkedin.com
 
 | Proyecto | Stack |
 | --- | --- |
+| Mesavaro — carta digital con QR para hostelería ([mesavaro.es](https://mesavaro.es)) | Next.js, QR, multidioma |
 | Lean AI Assistant — asistente RAG sobre Lean Manufacturing | Python, LangChain, Qdrant |
 | Pollería App — pedidos y TPV en red local para un negocio real | FastAPI, WebSockets, Next.js |
 | Detección de humo y fuego — visión artificial | YOLOv8, PyTorch, RunPod |

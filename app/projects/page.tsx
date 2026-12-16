@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 import { motion, Variants } from "framer-motion";
 
@@ -51,6 +52,55 @@ export default function Projects() {
           animate="show"
           variants={{ hidden: {}, show: { transition: { staggerChildren: 0.18 } } }}
         >
+
+          {/* 0️⃣ MESAVARO */}
+          <span id="mesavaro" className="section-anchor" />
+          <motion.div variants={fadeUp} className="rounded-xl border bg-white/70 backdrop-blur p-6 shadow-sm transition hover:shadow-md">
+            <h2 className="text-xl font-semibold">
+              Mesavaro — carta digital para hostelería
+            </h2>
+            <p className="mt-3 text-sm text-gray-600">
+              Producto SaaS que sustituye la carta impresa por una carta digital accesible
+              con un código QR. El local actualiza platos, precios y alérgenos desde un
+              panel y el mismo QR muestra siempre la versión vigente.
+            </p>
+            <ul className="mt-4 text-sm space-y-2">
+              <li>→ Carta móvil sin instalar ninguna app, con fotos, ingredientes y alérgenos</li>
+              <li>→ Panel de gestión para categorías, formatos, precios y disponibilidad</li>
+              <li>→ Varios idiomas desde la misma página y estadísticas básicas de uso</li>
+              <li>→ Modelo de negocio: alta inicial más plan mensual o anual</li>
+            </ul>
+            <div className="mt-5 flex flex-wrap justify-center gap-6">
+              <Image src="/projects/mesavaro-carta.jpg" width={469} height={1015} alt="Carta digital de Mesavaro en el móvil" className="w-full max-w-[260px] h-auto rounded-2xl border" />
+              <Image src="/projects/mesavaro-plato.jpg" width={469} height={1015} alt="Detalle de un plato con ingredientes y alérgenos" className="w-full max-w-[260px] h-auto rounded-2xl border" />
+            </div>
+            <p className="mt-4 text-sm">
+              <b>Impacto:</b> el local deja de reimprimir cartas cada vez que cambia un precio
+              o se agota un plato, y el cliente consulta alérgenos desde su móvil.
+            </p>
+            <p className="mt-2 text-sm">
+              <b>Stack:</b> Next.js, generación de códigos QR, panel de administración,
+              carta multidioma, despliegue propio
+            </p>
+            <div className="mt-5 flex gap-3 flex-wrap">
+              <a
+                href="https://mesavaro.es/carta/ejemplo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 text-sm rounded-lg border transition hover:bg-gray-100"
+              >
+                Ver carta de ejemplo
+              </a>
+              <a
+                href="https://mesavaro.es"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 text-sm rounded-lg bg-orange-500 text-white transition hover:bg-orange-600"
+              >
+                Visitar mesavaro.es
+              </a>
+            </div>
+          </motion.div>
 
           {/* 1️⃣ LEAN AI */}
           <motion.div variants={fadeUp} className="rounded-xl border bg-white/70 backdrop-blur p-6 shadow-sm transition hover:shadow-md">

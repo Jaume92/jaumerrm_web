@@ -1,9 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 const KEY = "analytics-consent";
+const EVENT = "analytics-consent-change";
 const CLARITY_ID = "v5uz6y7t6t";
+
+type Consent = "granted" | "denied" | "unset";
 
 function loadClarity() {
   if (document.getElementById("clarity-script")) return;
@@ -14,28 +17,41 @@ function loadClarity() {
   document.head.appendChild(s);
 }
 
+function subscribe(callback: () => void) {
+  window.addEventListener(EVENT, callback);
+  return () => window.removeEventListener(EVENT, callback);
+}
+
+function getSnapshot(): Consent {
+  try {
+    const saved = localStorage.getItem(KEY);
+    return saved === "granted" || saved === "denied" ? saved : "unset";
+  } catch {
+    return "denied";
+  }
+}
+
+// En el servidor no se muestra nada: el banner aparece tras hidratar.
+function getServerSnapshot(): Consent {
+  return "denied";
+}
+
 export default function CookieConsent() {
-  const [visible, setVisible] = useState(false);
+  const consent = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+  const production = process.env.NODE_ENV === "production";
 
   useEffect(() => {
-    if (process.env.NODE_ENV !== "production") return;
-    let saved: string | null = null;
-    try {
-      saved = localStorage.getItem(KEY);
-    } catch {}
-    if (saved === "granted") loadClarity();
-    else if (saved === null) setVisible(true);
-  }, []);
+    if (production && consent === "granted") loadClarity();
+  }, [production, consent]);
 
   function choose(value: "granted" | "denied") {
     try {
       localStorage.setItem(KEY, value);
     } catch {}
-    if (value === "granted") loadClarity();
-    setVisible(false);
+    window.dispatchEvent(new Event(EVENT));
   }
 
-  if (!visible) return null;
+  if (!production || consent !== "unset") return null;
 
   return (
     <div className="cookie-banner" role="dialog" aria-label="Preferencias de analítica">
