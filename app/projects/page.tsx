@@ -53,21 +53,26 @@ export default function Projects() {
               JRRM AI Office — oficina visual de agentes de IA
             </h2>
             <p className="mt-3 text-sm text-gray-600">
-              Panel en vivo donde ChatGPT y Claude trabajan como agentes dentro de una oficina
+              Panel en vivo donde Codex y Claude Code trabajan como agentes dentro de una oficina
               isométrica en 3D. Cada agente muestra su estado y su actividad, y se les escribe
-              desde un chat común.
+              desde un chat común. Los CLI se autentican con mis suscripciones de ChatGPT y Claude.
             </p>
             <ul className="mt-4 text-sm space-y-2">
-              <li>→ Chat para hablar con un agente concreto, en modo Automático (responde uno disponible) o con el Equipo</li>
-              <li>→ Tareas e historial de conversaciones</li>
-              <li>→ Estado en vivo de cada agente y seguimiento de su límite de uso de 5 horas</li>
-              <li>→ Backend propio protegido con token</li>
+              <li>→ Oficina 3D isométrica con Three.js, React Three Fiber y Drei, actualizada en directo por WebSocket</li>
+              <li>→ Backend FastAPI que orquesta a Codex CLI y Claude Code desde un chat común, con modo Automático o Equipo</li>
+              <li>→ Tareas, historial y estado de cada agente, con seguimiento de su límite de uso de 5 horas</li>
+              <li>→ Persistencia con SQLite y SQLAlchemy; pruebas con Pytest y Vitest</li>
+              <li>→ Despliegue con Docker Compose y Nginx en un servidor propio, con acceso privado por Tailscale</li>
             </ul>
             <div className="mt-5 w-full overflow-hidden rounded-lg border">
               <Image src="/projects/oficina-ia.jpg" width={1877} height={872} alt="Panel de JRRM AI Office con ChatGPT y Claude trabajando en una oficina isométrica" className="w-full h-auto" />
             </div>
             <p className="mt-4 text-sm">
               <b>Acceso:</b> privado. La aplicación corre en mi propia red y no está abierta al público.
+            </p>
+            <p className="mt-2 text-sm">
+              <b>Stack:</b> React, TypeScript, Vite, Tailwind CSS, Zustand, Three.js, Python,
+              FastAPI, SQLite, WebSocket, Docker Compose, Nginx
             </p>
           </motion.div>
 
