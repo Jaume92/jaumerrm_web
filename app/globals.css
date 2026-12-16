@@ -135,7 +135,8 @@ h2 > span { color: #6f7366; }
 .project-item:nth-child(1) .project-image { height: 300px; }
 .project-image > img { object-fit: cover; transition: transform .5s; }
 .project-image:hover > img { transform: scale(1.05); }
-.project-image.orders > img, .project-image.analytics > img { object-fit: contain; padding: 18px; }
+.project-image.analytics > img { object-fit: contain; padding: 18px; }
+.project-image.orders > img { object-fit: cover; object-position: left top; }
 .project-image.orders { background: #1d1a14; }
 .project-image.vision { background: #0b110e; }
 .project-image.factory { background: #12170f; }
