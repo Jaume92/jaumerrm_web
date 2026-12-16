@@ -10,12 +10,6 @@ const powerbiImages = [
   "/projects/powerbi_3.png",
 ];
 
-const polleriaImages = [
-  "/projects/pollos1.png",
-  "/projects/Pollos2.png",
-  "/projects/Pollos3.png",
-];
-
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 30 },
   show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: [0.25, 0.1, 0.25, 1] } },
@@ -23,7 +17,6 @@ const fadeUp: Variants = {
 
 export default function Projects() {
   const [current, setCurrent] = useState(0);
-  const [currentPolleria, setCurrentPolleria] = useState(0);
 
   return (
     <main id="main-content" className="min-h-screen bg-gradient-to-br from-white via-orange-50 to-white text-gray-900 px-6 py-16">
@@ -197,39 +190,23 @@ export default function Projects() {
               <li>→ Integración directa con impresora térmica</li>
               <li>→ Arquitectura local optimizada para bajo consumo</li>
             </ul>
-            <div className="mt-5 relative">
-              <button
-                onClick={() =>
-                  setCurrentPolleria(currentPolleria === 0 ? polleriaImages.length - 1 : currentPolleria - 1)
-                }
-                className="absolute left-3 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white rounded-full p-2 shadow transition"
-              >
-                ←
-              </button>
-              <img
-                src={polleriaImages[currentPolleria]}
-                className="w-full h-full object-cover rounded-lg border"
-                alt="Pollería App"
-              />
-              <button
-                onClick={() =>
-                  setCurrentPolleria(currentPolleria === polleriaImages.length - 1 ? 0 : currentPolleria + 1)
-                }
-                className="absolute right-3 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white rounded-full p-2 shadow transition"
-              >
-                →
-              </button>
-            </div>
-            <div className="flex justify-center gap-4 mt-4">
-              {polleriaImages.map((_, index) => (
-                <button
-                  key={index}
-                  onClick={() => setCurrentPolleria(index)}
-                  className={`w-3 h-3 rounded-full transition ${
-                    currentPolleria === index ? "bg-orange-500" : "bg-gray-300 hover:bg-gray-400"
-                  }`}
+            <div className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-5">
+              <figure className="min-w-0">
+                <img
+                  src="/projects/brasa-pedidos-tablet.png"
+                  className="w-full aspect-video object-cover rounded-lg border"
+                  alt="Pantalla de Pedidos de la tablet"
                 />
-              ))}
+                <figcaption className="mt-2 text-sm font-medium text-gray-700 text-center">Pedidos</figcaption>
+              </figure>
+              <figure className="min-w-0">
+                <img
+                  src="/projects/brasa-cocina-tablet.png"
+                  className="w-full aspect-video object-cover rounded-lg border"
+                  alt="Pantalla de Cocina de la tablet"
+                />
+                <figcaption className="mt-2 text-sm font-medium text-gray-700 text-center">Cocina</figcaption>
+              </figure>
             </div>
             <p className="mt-4 text-sm">
               <b>Impacto:</b> mejora del flujo operativo, reducción de tiempos de pedido,
