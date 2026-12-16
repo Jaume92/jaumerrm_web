@@ -8,6 +8,7 @@ Web: [jaumerrm.dev](https://www.jaumerrm.dev) · [LinkedIn](https://linkedin.com
 
 | Proyecto | Stack |
 | --- | --- |
+| JRRM AI Office — oficina isométrica con agentes ChatGPT y Claude (acceso privado) | Multi-agente, 3D |
 | Mesavaro — carta digital con QR para hostelería ([mesavaro.es](https://mesavaro.es)) | Next.js, QR, multidioma |
 | Lean AI Assistant — asistente RAG sobre Lean Manufacturing | Python, LangChain, Qdrant |
 | Pollería App — pedidos y TPV en red local para un negocio real | FastAPI, WebSockets, Next.js |

@@ -46,6 +46,31 @@ export default function Projects() {
           variants={{ hidden: {}, show: { transition: { staggerChildren: 0.18 } } }}
         >
 
+          {/* 0️⃣ JRRM AI OFFICE */}
+          <span id="oficina-ia" className="section-anchor" />
+          <motion.div variants={fadeUp} className="rounded-xl border bg-white/70 backdrop-blur p-6 shadow-sm transition hover:shadow-md">
+            <h2 className="text-xl font-semibold">
+              JRRM AI Office — oficina visual de agentes de IA
+            </h2>
+            <p className="mt-3 text-sm text-gray-600">
+              Panel en vivo donde ChatGPT y Claude trabajan como agentes dentro de una oficina
+              isométrica en 3D. Cada agente muestra su estado y su actividad, y se les escribe
+              desde un chat común.
+            </p>
+            <ul className="mt-4 text-sm space-y-2">
+              <li>→ Chat para hablar con un agente concreto, en modo Automático (responde uno disponible) o con el Equipo</li>
+              <li>→ Tareas e historial de conversaciones</li>
+              <li>→ Estado en vivo de cada agente y seguimiento de su límite de uso de 5 horas</li>
+              <li>→ Backend propio protegido con token</li>
+            </ul>
+            <div className="mt-5 w-full overflow-hidden rounded-lg border">
+              <Image src="/projects/oficina-ia.jpg" width={1877} height={872} alt="Panel de JRRM AI Office con ChatGPT y Claude trabajando en una oficina isométrica" className="w-full h-auto" />
+            </div>
+            <p className="mt-4 text-sm">
+              <b>Acceso:</b> privado. La aplicación corre en mi propia red y no está abierta al público.
+            </p>
+          </motion.div>
+
           {/* 0️⃣ MESAVARO */}
           <span id="mesavaro" className="section-anchor" />
           <motion.div variants={fadeUp} className="rounded-xl border bg-white/70 backdrop-blur p-6 shadow-sm transition hover:shadow-md">
